@@ -1,0 +1,12 @@
+Kebutuhan Fungsional V1.0.0 :
+1.	Admin dapat mengupdate daftar acara yang sudah ada
+2.	Admin dapat menambah daftar acara yang baru
+3.	Admin dapat menghapus daftar acara yang sudah ada
+4.	User dapat melihat profil web tersebut
+5.	User dapat melihat info daftar acara
+Baseline :
+V1.0.0
+- Admin dapat menambah, mengedit dan menghapus acara
+- Terdapat fitur daftar acara pada halaman admin
+- Terdapat fitur pencarian pada halaman admin
+- Pada halaman utama menampilkan info mengenai acara musik
